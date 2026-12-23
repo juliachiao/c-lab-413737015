@@ -1,8 +1,23 @@
 #include "grade.h"
 
 /* L1 */
-int sum_scores(int a[], int n) { return 0; }
-double average(int sum, int n) { return 0.0; }
+int sum_scores(int a[], int n)
+{
+    int sum = 0;
+    int i;
+    for (i = 0; i < n; i++) {
+        sum = sum + a[i];
+    }
+    return sum;
+}
+
+double average(int sum, int n)
+{
+    if (n == 0) {
+        return 0.0;
+    }
+    return (double)sum / n;
+}
 
 /* L2 */
 char grade_letter(int score) { return '?'; }
