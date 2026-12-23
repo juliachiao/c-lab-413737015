@@ -36,8 +36,32 @@ char grade_letter(int score)
 }
 
 /* L3 */
-int count_pass(int a[], int n) { return 0; }
-void min_max(int a[], int n, int *min, int *max) { *min = 0; *max = 0; }
+int count_pass(int a[], int n)
+{
+    int count = 0;
+    int i;
+    for (i = 0; i < n; i++) {
+        if (a[i] >= 60) {
+            count++;
+        }
+    }
+    return count;
+}
+
+void min_max(int a[], int n, int *min, int *max)
+{
+    int i;
+    *min = a[0];
+    *max = a[0];
+    for (i = 1; i < n; i++) {
+        if (a[i] < *min) {
+            *min = a[i];
+        }
+        if (a[i] > *max) {
+            *max = a[i];
+        }
+    }
+}
 
 /* L4:swap_by_value 是老師寫好的,不要改 */
 void swap_by_value(int x, int y)
