@@ -20,7 +20,20 @@ double average(int sum, int n)
 }
 
 /* L2 */
-char grade_letter(int score) { return '?'; }
+char grade_letter(int score)
+{
+    if (score >= 90) {
+        return 'A';
+    } else if (score >= 80) {
+        return 'B';
+    } else if (score >= 70) {
+        return 'C';
+    } else if (score >= 60) {
+        return 'D';
+    } else {
+        return 'F';
+    }
+}
 
 /* L3 */
 int count_pass(int a[], int n) { return 0; }
