@@ -70,7 +70,12 @@ void swap_by_value(int x, int y)
     x = y;
     y = t;
 }
-void swap(int *x, int *y) { }
+void swap(int *x, int *y)
+{
+    int temp = *x;
+    *x = *y;
+    *y = temp;
+}
 
 /* L5 */
 void bubble_sort(int a[], int n) { }
